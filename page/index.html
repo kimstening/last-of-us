@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body onload="hidetext()">
+    <div id="loadingscreen">
+        <button onclick="startsite()">Start</button>
+    </div>
+
+    <div id="mainSite" style="display: none;">
+        <div class="header">
+            <h1>Last of us</h1>
+        </div>
+        <div class="nav"></div>
+        <div class="container">
+            <div class="content">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.php">Shop</a></li>
+                    <li><a href="about.php">About</a></li>
+                    <li><a href="contact.php">Contact</a></li>
+                </ul>
+            </div>
+            <div class="characters">
+                <h2>Characters</h2>
+            </div>
+            <div class="characters">
+                <p>Joel Miller</p>
+                <button onclick="toggletext(this)" data-target="joeltext">Info</button>
+            </div>
+            <div class="characters">
+                <p>Ellie Williams</p>
+                <button onclick="toggletext(this)" data-target="ellietext">Info</button>
+            </div>
+        </div>
+
+        <div class="overlay" id="joeltext" style="display:none">
+            <button class="closebtn" data-target="joeltext">X</button>
+            <p>Joel is a survivor in a world that has fallen apart. After losing everything at the start of the outbreak, he becomes hardened, distant, and willing to do whatever it takes to stay alive. As he travels across a ruined United States, he meets Ellie Williams — a teenage girl who slowly changes him. What begins as a simple mission turns into something far deeper: a bond that feels like that of a father and daughter. Joel is not a traditional hero. He makes difficult, often brutal choices, driven by love, fear, and the need to never lose someone again.</p>
+            <img src="https://tse3.mm.bing.net/th/id/OIP.n3FsLMOer5Qf9wkvDnJBzgHaJR?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" class="chcimg">
+        </div>
+
+        <div class="overlay" id="ellietext" style="display:none">
+            <button class="closebtn" data-target="ellietext">X</button>
+            <p>Ellie is a teenager who is immune to the fungal infection that has devastated humanity. Raised in a quarantine zone, she has never known a world without danger. Tough, sarcastic, and fiercely loyal, she hides deep pain behind dark humour. When she is paired with Joel, she is initially just cargo — a girl to be delivered. But the journey changes everything. Ellie begins to understand what it means to trust someone again, and what it costs to survive in a world that rarely rewards it.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqDECz7LFZTaM8vosAFVfzu7vKp9PTeEGibk9NGovA3uvhPMlfxCQ1mVf0E_sPbjNOP9uoJ8UpTzwRPkSyw2HpvC7hkw8UUzeuwv2L7FpU&s=10" alt="" class="chcimg">
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
